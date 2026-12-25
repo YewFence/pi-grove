@@ -8,7 +8,7 @@ aube = "2"
 git-cliff = "2"
 "packslip:github.com/YewFence/actions/josh" = { version = "26.8.28", minimum_release_age = "0d" }
 pinact = "4"
-jactionlint = "2"
+arbitre = "3.0.0"
 "github:suzuki-shunsuke/nllint" = "1"
 typos = "1.48.0"
 betterleaks = "1"
