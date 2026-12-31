@@ -37,14 +37,14 @@
   },
   "dependencies": {
     "picomatch": "^4.0.7",
-    "shell-quote": "^1.12.0",
+    "shell-quote": "^1.12.1",
     "smol-toml": "^1.9.1"
   },
   "peerDependencies": {
     "@earendil-works/pi-coding-agent": "*"
   },
   "engines": {
-    "node": ">=26"
+    "node": ">=26.15.1"
   },
   "pi": {
     "extensions": [
